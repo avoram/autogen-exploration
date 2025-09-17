@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.env
+.env.*
+# VS Code
+.vscode/
+# macOS
+.DS_Store
+# Streamlit
+.streamlit/
+# AutogenStudio
+.autogenstudio/
+# Jupyter
+.ipynb_checkpoints/
+# Logs
+*.log
+# Test
+.coverage
+htmlcov/
+# Others
+*.sqlite3
+*.db
+*.bak
+*.tmp
+*.swp
+*.swo
+# Exclude all system and library folders
+# Add more as needed
